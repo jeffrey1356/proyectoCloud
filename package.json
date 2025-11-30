@@ -1,0 +1,16 @@
+{
+  "name": "tarea5",
+  "version": "1.0.0",
+  "description": "tarea numero 5",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon scr/index.js"
+  },
+  "author": "Jeffrey Godoy",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql": "^2.18.1"
+  }
+}
